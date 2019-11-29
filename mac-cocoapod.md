@@ -4,3 +4,7 @@
 预编译包构建，
 工程 pod 管理，
 静态库集成等。
+
+Gemfile
+.gemspec
+Rakefile
