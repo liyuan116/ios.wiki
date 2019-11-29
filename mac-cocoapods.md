@@ -8,3 +8,4 @@
 Gemfile
 .gemspec
 Rakefile
+ruby
